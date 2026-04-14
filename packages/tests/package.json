@@ -1,0 +1,17 @@
+{
+  "name": "fndiff-tests",
+  "private": true,
+  "type": "module",
+  "version": "0.0.0",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "fndiff": "workspace:*"
+  }
+}
